@@ -1,0 +1,28 @@
+# Core dependencies (chatterbox source is vendored locally)
+numpy>=1.24.0,<2.0.0
+librosa==0.11.0
+s3tokenizer
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.40.0
+diffusers>=0.29.0
+conformer==0.3.2
+safetensors>=0.4.0
+perth==1.0.0
+soundfile
+huggingface_hub
+
+# Multilingual support dependencies
+pykakasi>=2.2.0
+spacy-pkuseg
+omegaconf
+pyloudnorm
+
+# Optional dependency for watermarking (uncomment if needed)
+# resemble-perth==1.0.1
+
+# Optional for Hebrew text processing
+# dicta_onnx
+
+# Optional for Russian text processing  
+# russian_text_stresser
